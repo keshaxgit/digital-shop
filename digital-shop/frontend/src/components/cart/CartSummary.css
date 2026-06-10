@@ -1,0 +1,27 @@
+.cart-summary {
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.cart-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  text-transform: uppercase;
+}
+
+.cart-summary-total {
+  font-size: var(--text-xl);
+}
+
+.cart-summary-actions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: flex-end;
+}

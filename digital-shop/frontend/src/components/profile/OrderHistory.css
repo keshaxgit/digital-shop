@@ -1,0 +1,80 @@
+.order-history {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.order-history-empty {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-gray-300);
+  text-align: center;
+  padding: var(--space-lg);
+}
+
+.order-item {
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.order-id {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+.order-status {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.order-status-pending {
+  background-color: var(--color-gray-100);
+  color: var(--color-gray-400);
+}
+
+.order-status-completed {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.order-items {
+  border-top: 1px solid var(--color-gray-100);
+  border-bottom: 1px solid var(--color-gray-100);
+  padding: var(--space-sm) 0;
+  margin-bottom: var(--space-sm);
+}
+
+.order-item-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  padding: 2px 0;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-date {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-gray-300);
+}
+
+.order-total {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+}

@@ -1,0 +1,31 @@
+.admin-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.admin-page h1 {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.admin-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.admin-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.admin-section h2 {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

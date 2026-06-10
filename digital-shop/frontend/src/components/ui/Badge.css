@@ -1,0 +1,11 @@
+.badge {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  padding: 1px 6px;
+  min-width: 18px;
+  text-align: center;
+  display: inline-block;
+}

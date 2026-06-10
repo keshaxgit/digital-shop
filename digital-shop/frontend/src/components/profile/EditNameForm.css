@@ -1,0 +1,9 @@
+.edit-name-form {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-end;
+}
+
+.edit-name-form .input-group {
+  flex: 1;
+}
